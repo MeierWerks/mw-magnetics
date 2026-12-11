@@ -55,3 +55,12 @@ footer{background:var(--ink);color:var(--paper)}
 .project-faq summary{cursor:pointer;font-weight:650}
 .project-faq p{margin-top:8px}
 @media(max-width:760px){.steps li{grid-template-columns:2rem minmax(0,1fr);gap:10px}.steps p{grid-column:2}}
+.use-case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:start;gap:24px;padding:30px 0;border-top:1px solid var(--rule)}
+.use-case:first-child{padding-top:0;border:0}
+.use-case h2{font-size:clamp(2.15rem,4.2vw,3.55rem)}
+.use-case p+p{margin-top:12px}
+.use-case .evaluation{padding-left:12px;border-left:3px solid var(--division)}
+.evaluation strong{display:block;color:var(--ink)}
+.division-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.division-links a{font-weight:650;border-top:3px solid var(--division);padding-top:12px}
+@media(max-width:760px){.use-case,.division-links{grid-template-columns:1fr}.use-case{gap:12px}}
